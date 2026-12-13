@@ -27,7 +27,13 @@ If you cannot see why a trade exists, you do not take it. `NO_TRADE` is a core d
 
 ## Screenshots
 
-> Placeholder: Clean, cropped **App Ticket View** and **Terminal View** screenshots (desktop and mobile view) will be added here once verified free of telemetry, model IDs, costs, and admin counters.
+### App Ticket View & Terminal View (`NO_TRADE` Output)
+
+![App Ticket View and Terminal View](images/ticket-and-terminal-no-trade.jpg)
+
+### Terminal View (Multi-Pass Signal Analysis)
+
+![Terminal View Analyzing Signals](images/terminal-analyzing-signals.jpg)
 
 ## Links
 
