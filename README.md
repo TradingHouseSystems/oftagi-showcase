@@ -31,11 +31,11 @@ If you cannot see why a trade exists, you do not take it. `NO_TRADE` is a core d
 
 ### App Ticket View & Terminal View (`NO_TRADE` Output)
 
-![App Ticket View and Terminal View](images/ticket-and-terminal-no-trade.jpg)
+<img width="2613" height="988" alt="image" src="https://github.com/user-attachments/assets/cfd2d5de-b585-420c-8a35-5b08a883d1f1" />
 
 ### Terminal View (Multi-Pass Signal Analysis)
 
-![Terminal View Analyzing Signals](images/terminal-analyzing-signals.jpg)
+<img width="3440" height="1235" alt="image" src="https://github.com/user-attachments/assets/22b0ff36-2465-4ae3-98c3-05f2502f0482" />
 
 ## Links
 
