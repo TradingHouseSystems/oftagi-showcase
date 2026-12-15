@@ -27,6 +27,8 @@ If you cannot see why a trade exists, you do not take it. `NO_TRADE` is a core d
 
 ## Screenshots
 
+<img width="3440" height="1248" alt="image" src="https://github.com/user-attachments/assets/4694c089-5b97-44fe-9c90-8ceebc3cf2e5" />
+
 ### App Ticket View & Terminal View (`NO_TRADE` Output)
 
 ![App Ticket View and Terminal View](images/ticket-and-terminal-no-trade.jpg)
